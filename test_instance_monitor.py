@@ -1,4 +1,4 @@
-from hello import hot_instances
+from instance_monitor import hot_instances
 
 def test_running_above_90_is_flagged():
     instances = [{"id": "1-1", "state": "running", "cpu":95}]
