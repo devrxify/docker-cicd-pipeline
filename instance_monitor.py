@@ -1,7 +1,7 @@
 def hot_instances (instances):
     flagged  = []
     for i in instances:
-        if i["state"] == "running" and  i["cpu"] >= 90:
+        if i["state"] == "running" and  i["cpu"] > 90:
             flagged.append(i["id"])
     return flagged
 
